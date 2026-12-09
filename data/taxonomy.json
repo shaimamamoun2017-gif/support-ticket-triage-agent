@@ -1,0 +1,21 @@
+{
+  "company": "NovaMart (fictional online electronics store)",
+  "categories": {
+    "Billing and Payments": "Billing team",
+    "Shipping and Delivery": "Logistics team",
+    "Returns and Refunds": "Returns team",
+    "Account and Login": "Account Support team",
+    "Product Information": "Product Advice team",
+    "Technical Issue": "Technical Support team"
+  },
+  "urgency_levels": {
+    "High": "Money lost, suspected fraud or security risk, legal threat, or the customer cannot use a paid service at all",
+    "Medium": "The customer is blocked from a normal task such as an order, delivery, or return, with no financial or safety risk",
+    "Low": "General questions or information requests"
+  },
+  "escalation_rules": [
+    "Escalate to a human if urgency is High",
+    "Escalate to a human if no FAQ entry answers the question",
+    "Escalate to a human if the ticket mentions fraud, legal action, or personal data"
+  ]
+}
