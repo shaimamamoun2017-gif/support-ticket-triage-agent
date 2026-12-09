@@ -1,0 +1,12 @@
+[
+  {"id": "FAQ-01", "category": "Shipping and Delivery", "question": "How long does standard delivery take?", "answer": "Standard delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days."},
+  {"id": "FAQ-02", "category": "Shipping and Delivery", "question": "How can I track my order?", "answer": "Open My Orders in your account and select Track Order, or use the tracking link in your shipping confirmation email."},
+  {"id": "FAQ-03", "category": "Returns and Refunds", "question": "What is the return policy?", "answer": "Unused items can be returned within 30 days of delivery in their original packaging. Start a return from My Orders."},
+  {"id": "FAQ-04", "category": "Returns and Refunds", "question": "How long do refunds take?", "answer": "Refunds are issued to the original payment method within 5 to 7 business days after we receive the returned item."},
+  {"id": "FAQ-05", "category": "Account and Login", "question": "How do I reset my password?", "answer": "Select Forgot Password on the login page and follow the link sent to your registered email. The link expires after 30 minutes."},
+  {"id": "FAQ-06", "category": "Account and Login", "question": "How do I change my email address?", "answer": "Go to Account Settings, select Profile, and update your email. A confirmation message is sent to the new address."},
+  {"id": "FAQ-07", "category": "Billing and Payments", "question": "Which payment methods are accepted?", "answer": "We accept Visa, Mastercard, bank transfer, and cash on delivery in eligible areas."},
+  {"id": "FAQ-08", "category": "Billing and Payments", "question": "How do I get an invoice?", "answer": "Invoices are available under My Orders. Select the order and choose Download Invoice."},
+  {"id": "FAQ-09", "category": "Product Information", "question": "What warranty do products have?", "answer": "Electronics include a 12-month manufacturer warranty. Keep your invoice as proof of purchase."},
+  {"id": "FAQ-10", "category": "Technical Issue", "question": "The app or website will not load. What should I do?", "answer": "Clear your browser cache or update the app to the latest version, then try again. If the problem continues, contact us with your device model and a screenshot."}
+]
