@@ -9,7 +9,7 @@
     "Technical Issue": "Technical Support team"
   },
   "urgency_levels": {
-    "High": "Money lost, suspected fraud or security risk, legal threat, or the customer cannot use a paid service at all",
+    "High": "Money lost, suspected fraud or security risk, legal threat, goods paid for but lost, misdelivered or unusable on arrival, or the customer cannot use a paid service at all",
     "Medium": "The customer is blocked from a normal task such as an order, delivery, or return, with no financial or safety risk",
     "Low": "General questions or information requests"
   },
