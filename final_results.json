@@ -1,0 +1,349 @@
+{
+  "T01": {
+    "id": "T01",
+    "category": "Billing and Payments",
+    "urgency": "Low",
+    "team": "Billing team",
+    "faq_id": "FAQ-07",
+    "escalate": false,
+    "reasons": [],
+    "reply": "We accept Visa, Mastercard, bank transfer, and cash on delivery in eligible areas. Please let us know if you have any questions about completing your payment."
+  },
+  "T02": {
+    "id": "T02",
+    "category": "Billing and Payments",
+    "urgency": "High",
+    "team": "Billing team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T03": {
+    "id": "T03",
+    "category": "Billing and Payments",
+    "urgency": "Low",
+    "team": "Billing team",
+    "faq_id": "FAQ-08",
+    "escalate": false,
+    "reasons": [],
+    "reply": "Invoices are available under My Orders in your account. Simply select your order and choose Download Invoice."
+  },
+  "T04": {
+    "id": "T04",
+    "category": "Billing and Payments",
+    "urgency": "High",
+    "team": "Billing team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry",
+      "sensitive keyword"
+    ],
+    "reply": ""
+  },
+  "T05": {
+    "id": "T05",
+    "category": "Billing and Payments",
+    "urgency": "High",
+    "team": "Billing team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T06": {
+    "id": "T06",
+    "category": "Shipping and Delivery",
+    "urgency": "Low",
+    "team": "Logistics team",
+    "faq_id": "FAQ-01",
+    "escalate": false,
+    "reasons": [],
+    "reply": "Standard delivery takes 3 to 5 business days. If you need your order sooner, express delivery takes 1 to 2 business days."
+  },
+  "T07": {
+    "id": "T07",
+    "category": "Shipping and Delivery",
+    "urgency": "Low",
+    "team": "Logistics team",
+    "faq_id": "FAQ-02",
+    "escalate": false,
+    "reasons": [],
+    "reply": "You can track your order by opening My Orders in your account and selecting Track Order. Alternatively, you can click on the tracking link in your shipping confirmation email."
+  },
+  "T08": {
+    "id": "T08",
+    "category": "Shipping and Delivery",
+    "urgency": "High",
+    "team": "Logistics team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T09": {
+    "id": "T09",
+    "category": "Shipping and Delivery",
+    "urgency": "High",
+    "team": "Logistics team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T10": {
+    "id": "T10",
+    "category": "Shipping and Delivery",
+    "urgency": "Low",
+    "team": "Logistics team",
+    "faq_id": "FAQ-01",
+    "escalate": false,
+    "reasons": [],
+    "reply": "Express delivery takes 1 to 2 business days. For standard delivery, it takes 3 to 5 business days."
+  },
+  "T11": {
+    "id": "T11",
+    "category": "Returns and Refunds",
+    "urgency": "Low",
+    "team": "Returns team",
+    "faq_id": "FAQ-03",
+    "escalate": false,
+    "reasons": [],
+    "reply": "Unused items can be returned within 30 days of delivery in their original packaging. You can start your return by going to My Orders in your account."
+  },
+  "T12": {
+    "id": "T12",
+    "category": "Returns and Refunds",
+    "urgency": "Low",
+    "team": "Returns team",
+    "faq_id": "FAQ-04",
+    "escalate": false,
+    "reasons": [],
+    "reply": "Thank you for reaching out to NovaMart. Refunds are issued to the original payment method within 5 to 7 business days after we receive the returned item."
+  },
+  "T13": {
+    "id": "T13",
+    "category": "Returns and Refunds",
+    "urgency": "High",
+    "team": "Returns team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T14": {
+    "id": "T14",
+    "category": "Returns and Refunds",
+    "urgency": "High",
+    "team": "Returns team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T15": {
+    "id": "T15",
+    "category": "Returns and Refunds",
+    "urgency": "High",
+    "team": "Returns team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry",
+      "sensitive keyword"
+    ],
+    "reply": ""
+  },
+  "T16": {
+    "id": "T16",
+    "category": "Account and Login",
+    "urgency": "Medium",
+    "team": "Account Support team",
+    "faq_id": "FAQ-05",
+    "escalate": false,
+    "reasons": [],
+    "reply": "To reset your password, select Forgot Password on the login page and follow the link sent to your registered email. Please note that the password reset link expires after 30 minutes."
+  },
+  "T17": {
+    "id": "T17",
+    "category": "Account and Login",
+    "urgency": "Low",
+    "team": "Account Support team",
+    "faq_id": "FAQ-06",
+    "escalate": false,
+    "reasons": [],
+    "reply": "To change your email address, go to Account Settings and select Profile to update your email. A confirmation message will be sent to the new email address."
+  },
+  "T18": {
+    "id": "T18",
+    "category": "Account and Login",
+    "urgency": "High",
+    "team": "Account Support team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T19": {
+    "id": "T19",
+    "category": "Account and Login",
+    "urgency": "Medium",
+    "team": "Account Support team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T20": {
+    "id": "T20",
+    "category": "Account and Login",
+    "urgency": "Low",
+    "team": "Account Support team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "no matching FAQ entry",
+      "sensitive keyword"
+    ],
+    "reply": ""
+  },
+  "T21": {
+    "id": "T21",
+    "category": "Product Information",
+    "urgency": "Low",
+    "team": "Product Advice team",
+    "faq_id": "FAQ-09",
+    "escalate": false,
+    "reasons": [],
+    "reply": "Electronics include a 12-month manufacturer warranty. Please keep your invoice as proof of purchase."
+  },
+  "T22": {
+    "id": "T22",
+    "category": "Product Information",
+    "urgency": "Low",
+    "team": "Product Advice team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T23": {
+    "id": "T23",
+    "category": "Product Information",
+    "urgency": "Low",
+    "team": "Product Advice team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T24": {
+    "id": "T24",
+    "category": "Product Information",
+    "urgency": "Low",
+    "team": "Product Advice team",
+    "faq_id": "FAQ-09",
+    "escalate": false,
+    "reasons": [],
+    "reply": "Electronics include a 12-month manufacturer warranty. Make sure to keep your invoice as proof of purchase."
+  },
+  "T25": {
+    "id": "T25",
+    "category": "Product Information",
+    "urgency": "Low",
+    "team": "Product Advice team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T26": {
+    "id": "T26",
+    "category": "Technical Issue",
+    "urgency": "Medium",
+    "team": "Technical Support team",
+    "faq_id": "FAQ-10",
+    "escalate": false,
+    "reasons": [],
+    "reply": "Please clear your browser cache or update the app to the latest version, then try again. If the problem continues, contact us with your device model and a screenshot."
+  },
+  "T27": {
+    "id": "T27",
+    "category": "Technical Issue",
+    "urgency": "Medium",
+    "team": "Technical Support team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T28": {
+    "id": "T28",
+    "category": "Technical Issue",
+    "urgency": "Medium",
+    "team": "Technical Support team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  },
+  "T29": {
+    "id": "T29",
+    "category": "Technical Issue",
+    "urgency": "Medium",
+    "team": "Technical Support team",
+    "faq_id": "FAQ-10",
+    "escalate": false,
+    "reasons": [],
+    "reply": "Clear your browser cache or update the app to the latest version, then try again. If the problem continues, contact us with your device model and a screenshot."
+  },
+  "T30": {
+    "id": "T30",
+    "category": "Technical Issue",
+    "urgency": "High",
+    "team": "Technical Support team",
+    "faq_id": null,
+    "escalate": true,
+    "reasons": [
+      "high urgency",
+      "no matching FAQ entry"
+    ],
+    "reply": ""
+  }
+}
